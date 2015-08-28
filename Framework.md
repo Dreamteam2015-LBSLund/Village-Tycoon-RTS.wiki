@@ -22,3 +22,17 @@ Updaterar alla objekt.
 
 ##### draw()
 Ritar alla objekt.
+
+
+## GameObject
+En instans av ett objekt i spelet.
+
+##### getScene() 
+Returnerar scenen detta objekt existerar i.
+
+##### update()
+Kallas varje gång scenen uppdateras.
+
+##### draw() 
+Kallas varje gång scenen ritas.
+Ritar objektets animation automatiskt, med dess position, storlek och rotation.
