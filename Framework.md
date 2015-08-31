@@ -1,6 +1,16 @@
 # Framework
+## Game
+##### setScene(Scene scene)
+Sätter nuvarande scenen och kallar på respektive onPause() och onResume().
+
 ## Scene
 Håller koll på alla objekt i en viss scen i spelet, och sköter updatering och ritning av dem.
+
+##### getCamera()
+Returnerar kameran som används när objekt ritas.
+
+##### getUiCamera()
+Returnerar kameran som används när UI ritas.
 
 ##### addObject(GameObject object)
 Lägger till ett objekt i scenen, och ger objektet en referens till sin scen.
