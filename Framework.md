@@ -51,6 +51,9 @@ Kallas när objektet tas bort från en scen.
 ##### update()
 Kallas varje gång scenen uppdateras.
 
+##### setDepth()
+Sätter detta objekts djup och sorterar listan i scenen.
+
 ##### draw() 
 Kallas varje gång scenen ritas.
 Ritar objektets animation automatiskt, med dess position, storlek och rotation.
