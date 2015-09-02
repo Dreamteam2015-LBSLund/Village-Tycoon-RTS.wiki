@@ -1,5 +1,5 @@
 # ResourceReader
-Läser speldata från filer i assets-mappen. Datan ska se ut som följande:  
+Läser speldata från filer i assets-mappen.  
 
 ### Formatet
 Exempel:  
